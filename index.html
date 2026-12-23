@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shanmugavel S, Data Analyst</title><meta name="description" content="Portfolio of Shanmugavel S, Data Analyst in Hosur, Tamil Nadu. ITC Limited, Birla Opus Paints, IIT Madras. Projects, skills and freelance work."><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ffd05c'/%3E%3Cpath d='M7 25v-7h5v7zm7 0V12h5v13zm7 0V7h5v18z' fill='%23211c35'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap"><link rel="stylesheet" href="kit.css">
+<style>
+:root{color-scheme:light;--k:#211c35;--fi:#211c35;--fb:#fff;--fl:2px solid #211c35;--fr:12px;--bb:#211c35;--bi:#fff;--br:99px;--bg:#ffd05c}
+html{scroll-behavior:auto;scroll-padding-top:0}body{background:var(--bg);color:var(--k);font:17px/1.5 Rubik,"Trebuchet MS",sans-serif}
+h1,h2{font-weight:800;line-height:1;letter-spacing:-.025em}h1{font-size:clamp(46px,5.5vw,84px)}h2{font-size:clamp(33px,4.1vw,58px)}h3{font-size:19px;line-height:1.2}
+#cv{position:fixed;inset:0;width:100%;height:100%;z-index:0;touch-action:pan-y}
+nav{background:color-mix(in srgb,var(--bg) 95%,transparent);position:fixed;z-index:5;top:0;left:0;right:0}nav .w{display:flex;gap:4px 22px;min-height:62px;align-items:center;overflow-x:auto}nav a{text-decoration:none;font-weight:700;padding:12px 0;white-space:nowrap}nav a:first-child{margin-right:auto}nav a[aria-current=true]{box-shadow:inset 0 -4px 0 var(--k)}
+#bar{position:fixed;left:0;top:0;height:5px;width:100%;background:var(--k);transform-origin:left;transform:scaleX(0);z-index:6}
+main{position:relative;z-index:1;pointer-events:none}main section{height:165vh}main section.p{height:150vh}main section:last-child{height:auto}
+.in{position:sticky;top:0;min-height:100vh;display:flex;align-items:center;padding:78px max(5vw,16px) 40px max(5vw,calc(50vw - 620px))}
+.tx{width:min(520px,41vw);display:grid;gap:15px;pointer-events:auto}.tx ul.l{list-style:disc;padding-left:20px;display:grid;gap:6px}.big{font-size:clamp(20px,1.9vw,25px);font-weight:500;line-height:1.35}.k{font-size:clamp(22px,2.3vw,31px);font-weight:700;line-height:1.1}
+.tx small{font-size:15px}.pn{display:flex;gap:10px;align-items:center;margin-top:6px}.pn button{width:50px;height:50px;border-radius:50%;border:0;background:var(--k);color:#fff;font-size:23px;line-height:1}
+.sk p{margin-top:3px}.sv{display:grid;gap:9px}.sv button{width:100%;text-align:left;border:0;background:#fffc;border-radius:14px;padding:12px 16px;display:grid;gap:2px;transition:transform .25s,background .25s}.sv button:hover{transform:translateX(10px);background:#fff}.sv b{font-size:18px}
+.ln{display:grid;gap:3px;font-weight:700}.ln a{overflow-wrap:anywhere;padding:4px 0}.st{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;font-size:15px}.st b{display:block;font-size:17px}
+@media(max-width:800px){.in{padding:46vh 12px 18px;align-items:flex-end}.tx{width:100%;background:#fff;border-radius:22px;padding:20px;gap:11px}.sv button{background:#f0edf7}.st{grid-template-columns:1fr 1fr}h1{font-size:44px}body{font-size:16px}}
+/* details open over the text, so the 3D scene stays in view */
+dialog{margin:auto auto auto max(2vw,calc(50vw - 660px));width:min(600px,49vw);max-height:92vh;border-radius:22px;box-shadow:0 18px 50px #211c3540;--fr:10px}dialog::backdrop{background:#211c3526}.pd h3{font-weight:800;letter-spacing:-.02em}.px{border-radius:50%}
+@media(max-width:800px){dialog{margin:auto 0 0;width:100%;max-width:100%;max-height:62vh;border-radius:22px 22px 0 0}}
+</style></head><body><canvas id="cv" role="img" aria-label="3D scenes that follow the text: a portrait, a monitor on a desk, a factory, project scenes, a desk and a rotary phone"></canvas><div id="bar"></div>
+<nav><div class="w"><a href="#home">Shanmugavel S</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#freelance">Freelance</a><a href="#contact">Contact</a></div></nav><main id="main"></main>
+<script src="data.js"></script><script src="photo.js"></script><script src="kit.js"></script><script>
+/* ---------- text ---------- */
+{const J=D.jobs,job=(j,h)=>`<h2>${j.co}</h2><p class="k">${j.role}</p><p>${j.when}, ${j.where}</p><ul class="l">${li(j.pts)}</ul>`;
+const T=[['home',`<h1>Shanmugavel S</h1><p class="k">Data Analyst</p><p class="big">Five years on the factory floor at ITC, now turning machine and business data into decisions.</p><p>${D.status}. Based in ${D.place}.</p><div class="copyrow"><a class="btn" href="#projects">See my projects</a><a class="btn alt" href="#contact">Contact me</a></div>`],
+['about',`<h2>About me</h2>${D.about.map(p=>`<p>${p}</p>`).join('')}`],['experience',job(J[2])],['analyst',job(J[1])],['birla',job(J[0])],
+['study',`<h2>Study and skills</h2><ul class="l">${D.edu.map(e=>`<li><b>${e.t}</b>, ${e.s}. ${e.when}. ${e.n}.</li>`).join('')}</ul><div class="sk">${Object.entries(D.skills).map(([k,v])=>`<p><b>${k}:</b> ${v.join(', ')}</p>`).join('')}</div>`],
+...D.projects.map((p,i)=>[i?'project-'+(i+1):'projects',`<h2>${p.t}</h2><p class="k">${p.k}</p><p>${p.d}</p><p><b>Built with</b> ${p.tech.join(', ')}</p><p><small>${({ITC:'ITC Limited',IITM:'IIT Madras',GUVI:'GUVI',NTTF:'NTTF'})[p.g]} project, ${i+1} of 15${i<2?'. Figures in the scene are samples.':''}</small></p><div class="copyrow"><button class="btn" data-p="${i}">Project details</button>${p.url?`<a class="btn alt" href="${p.url}" target="_blank" rel="noopener">View on GitHub</a>`:''}</div><div class="pn"><button data-go="${i+5}" aria-label="Previous">‹</button><button data-go="${i+7}" aria-label="Next">›</button></div>`,1]),
+['freelance',`<h2>Freelance work</h2><p>I take ${D.ways.join(', ').toLowerCase()}, remotely from Hosur, alongside my search for a full-time role. Pick one to ask about it.</p><div class="sv">${D.services.map(s=>`<button data-hire="${s.t}"><b>${s.t}</b><span>${s.d}</span></button>`).join('')}</div><ol class="st">${D.steps.map(s=>`<li><b>${s[0]}</b>${s[1]}</li>`).join('')}</ol>`],
+['contact',`<h2>Give me a ring</h2><p class="k">${D.phone}</p><div class="copyrow"><button class="btn" id="ring">Dial with sound</button><button class="btn alt" data-copy="${D.phone}">Copy number</button></div><div class="ln">${links()}</div><div id="form"></div><p><small>© 2026 Shanmugavel S, ${D.place}</small></p>`]];
+put('#main',T.map(t=>`<section id="${t[0]}" class="${t[2]?'p':''}"><div class="in"><div class="tx">${t[1]}</div></div></section>`).join(''));form('#form')}
+const SEC=$$('main section'),INN=SEC.map(s=>s.firstElementChild);let tops=[],hs=[],VH=innerHeight;
+const measure=()=>{VH=innerHeight;INN.forEach(e=>e.style.top=Math.min(0,VH-e.offsetHeight)+'px');SEC.forEach((s,i)=>{if(i<SEC.length-1){const base=s.classList.contains('p')?1.5:1.65;s.style.height=Math.max(base*VH,INN[i].offsetHeight+VH*.55)+'px'}});tops=SEC.map(s=>s.offsetTop);hs=SEC.map(s=>s.offsetHeight)};measure();document.fonts?.ready.then(measure);
+/* scene index: whole number while a section is held, fraction while the next one arrives */
+const where=()=>{let k=0;while(k<tops.length-1&&scrollY>=tops[k+1])k++;const end=tops[k]+hs[k]-VH,f=clamp((scrollY-end)/VH);return k===tops.length-1?k:k+f*f*(3-2*f)};
+const jump=i=>scrollTo({top:tops[clamp(i,0,tops.length-1)]+2,behavior:'instant'});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)jump(+b.dataset.go);const a=e.target.closest('a[href^="#"]');if(a){const i=SEC.findIndex(s=>'#'+s.id===a.hash);if(i>=0){e.preventDefault();jump(i);try{history.replaceState(null,'',a.hash)}catch(_){}}}});
+/* Previous and Next inside the details window move the 3D scene too */self.onProject=i=>{if(Math.round(where())!==i+6)jump(i+6)};
+const NAV=$$('nav a').map(a=>SEC.findIndex(s=>'#'+s.id===a.hash));
+const ui=()=>{const k=Math.round(where());bar.style.transform=`scaleX(${scrollY/(document.body.scrollHeight-VH||1)})`;let on=0;NAV.forEach((n,i)=>{if(k>=n)on=i});$$('nav a').forEach((a,i)=>a.setAttribute('aria-current',i===on))};addEventListener('scroll',ui,{passive:true});ui();
+if(location.hash){const i=SEC.findIndex(s=>'#'+s.id===location.hash);if(i>0)jump(i)}
+</script><script src="three.min.js"></script><script src="story.js"></script></body></html>
